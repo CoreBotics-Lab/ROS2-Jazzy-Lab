@@ -17,9 +17,6 @@
         "${workspaceFolder}/src/MCU_ROS2_integration_workbench/shared_libraries/python"
     ],
 
-    // --- Pixi Code Extension ---
-    "pixi-code.pixiExecutable": "~/.pixi/bin/pixi",
-
     // --- C++ & Clangd ---
     "C_Cpp.intelliSenseEngine": "disabled",
     "clangd.arguments": [
